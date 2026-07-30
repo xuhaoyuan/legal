@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 · 斑马 Zebra Pantry</title>
+<meta name="description" content="斑马（Zebra Pantry）的常见问题与反馈渠道。">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="mark"><i class="w1"></i><i class="w2"></i><i class="w1"></i><i class="w1"></i><i class="w3"></i><i class="w1"></i><i class="w2"></i><i class="w1"></i><i class="w2 urgent"></i></div>
+<h1>支持</h1>
+<p class="lede">斑马 · Zebra Pantry</p>
+<p class="meta">Support &amp; FAQ</p>
+</header>
+
+<div class="callout">
+<p><strong>反馈 / 报 bug：</strong>在 <a href="https://github.com/xuhaoyuan/legal/issues">GitHub Issues</a> 上开一个 issue。写清楚你的 iOS 版本、App 版本，以及怎样能重现。<br>
+<strong>Feedback or bug reports:</strong> open an issue on <a href="https://github.com/xuhaoyuan/legal/issues">GitHub Issues</a>. Please include your iOS version, app version, and how to reproduce it.</p>
+</div>
+
+<h2>常见问题</h2>
+
+<h3>扫了条码，为什么还要我自己填生产日期？</h3>
+<p>因为条码里根本没有日期。零售条码（EAN-13 / UPC）编码的是 GTIN，也就是「这是哪一款商品」，同一款商品的所有货品共用同一个码。生产日期是每一批不一样的，物理上不可能藏在条码里。所以斑马的做法是：商品档案扫一次建好并长期复用，日期每批录一次。</p>
+
+<h3>那扫码到底省了什么？</h3>
+<p>省的是第二次以后。第一次扫某款商品时你填名称和保质期时长，之后每次复扫同款，这两项都会自动带出来，你只需要确认生产日期。</p>
+
+<h3>包装上只印了到期日，没印生产日期怎么办？</h3>
+<p>在录入页把上方切换到「直接填到期日」，跳过生产日期和保质期时长。</p>
+
+<h3>条码磨花了 / 这东西根本没条码</h3>
+<p>扫码页底部有「手动输入条码」和「无条码，直接建」两个入口。散装、自制、分装的东西都能记。</p>
+
+<h3>为什么我没收到提醒？</h3>
+<p>按顺序检查：① 系统「设置 → 斑马 → 通知」是否允许；② App 内「设置」页顶部的提醒状态卡是否显示已开启；③ 提前提醒天数是否至少选了一项。另外，如果某件商品的提醒时间点已经过去了（比如今天补录一个昨天就该提醒的），那个时间点会被跳过，不会补发。</p>
+
+<h3>一次囤很多东西，通知会不会刷屏？</h3>
+<p>不会。同一天到期的商品会合并成一条通知。iOS 对单个 App 的待触发通知有 64 条上限，斑马只排最近的 48 个提醒日，并在每次数据变化后整体重排。</p>
+
+<h3>数据会同步到别的设备吗？</h3>
+<p>不会。当前版本完全离线，数据只在本机。你可以在「设置 → 导出备份」导出一个包含全部记录和图片的 zip 自行保管。</p>
+
+<h3>换手机 / 重装 App 数据会丢吗？</h3>
+<p>删除 App 会删掉全部数据。换手机前请先导出备份。（导入功能在计划中，当前版本只支持导出。）</p>
+
+<h3>为什么叫斑马？</h3>
+<p>因为条码就是一排斑马纹。</p>
+
+<h2>系统要求</h2>
+<p>iOS 13.0 或更高版本，iPhone。</p>
+
+<footer>
+<p>© 2026 xhy · <a href="privacy.html">隐私政策 / Privacy</a> · <a href="../index.html">返回 / Back</a></p>
+</footer>
+</div>
+</body>
+</html>
